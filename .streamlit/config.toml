@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#347a50"
+backgroundColor = "#f5faf5"
+secondaryBackgroundColor = "#eaf3eb"
+textColor = "#173b29"
+borderColor = "#d5e5d7"
+linkColor = "#286b43"
+font = "DM Sans:https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+headingFont = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&display=swap"
+baseRadius = "0.6rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+paddingTop = "1rem"
+paddingBottom = "2rem"
+metricValueFontSize = "1.8rem"
+metricValueFontWeight = 600
+chartCategoricalColors = ["#347a50", "#72a982", "#a9c99a", "#d4b96a", "#5d8d82", "#789b74"]
